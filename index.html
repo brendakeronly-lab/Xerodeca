@@ -827,8 +827,8 @@ body.has-cart .toast { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
     $('rows-kit').innerHTML = AROMAS.map(function (a) {
       var v = state.kit[a.id];
       return '<div class="row">' +
-        '<span class="mv">' + flameSvg() + '<img class="mini-vela" src="' + IMG[COR_DE[a.id]] + '" alt=""></span>' +
-        '<div class="name">' + a.name + '<small>vela ' + COR_DE[a.id] + '</small></div>' +
+        '<span class="mv">' + flameSvg() + '<img class="mini-vela" src="' + IMG[COR_DE[a.id]] + '" alt="Vela ' + COR_DE[a.id] + '"></span>' +
+        '<div class="name">' + a.name + '</div>' +
         '<div class="stepper">' +
           '<button type="button" data-kit="' + a.id + '" data-d="-1" aria-label="Menos ' + a.name + '"' + (v === 0 ? ' disabled' : '') + '>−</button>' +
           '<output aria-label="' + a.name + ' no kit">' + v + '</output>' +
